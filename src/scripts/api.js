@@ -1,7 +1,9 @@
 import { hello } from "./modules/helloworld.js";
-import { clientrequest_v1 } from "./modules/blog.js";
+import { blog_req_v1 } from "./modules/blog.js";
+import { proj_req_v1 } from "./modules/projects.js";
 
 export default {
-	hello,
-	clientrequest_v1
+  hello,
+  blog_req_v1,
+  proj_req_v1,
 };
